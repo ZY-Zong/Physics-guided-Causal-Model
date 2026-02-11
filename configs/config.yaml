@@ -1,0 +1,171 @@
+# exp setting
+# exp_name: 'MTR-50-train-42-comfort' # name that will be used in wandb
+# exp_name: 'wayformer-150-train-42-nuplan-b32-missing0.8'
+# exp_name: 'autobot-100-train-42-nuplan_pittsburgh-b32'
+# exp_name: 'MTR-40-train-42-nuplan_pittsburgh-b32'
+# exp_name: 'G2LTraj-80-train-42-nuplan_pittsburgh-b32'
+# exp_name: 'causalode-100-train-42-lrV1-b32'
+# exp_name: 'causalode-100-train-42-withSelfAttentions&CLSLoss'
+# exp_name: 'APE-30-train-42'
+# exp_name: 'ODEWayformer-150-train-42-modes6-miss0.1'
+
+
+# exp_name: 'DisentangledODEFormer-100-train-42-nuplan_pittsburgh-k0.4'
+# ckpt_path: null
+
+# exp_name: 'wayformer-150-train-42-nuplan_pittsburgh-b32'
+# exp_name: 'causalode-100-train-42-nuplan-b32-hidden240-noCLS-withActivation'
+# exp_name: 'odewayformer-150-train-42-nuplan-b32-hidden240'
+# exp_name: 'APE-150-train-42-womd-b32'
+# exp_name: 'G2LTraj-40-train-42-womd-b32'
+
+## Old versions
+# exp_name: 'causalode-60-train-42-nuplan-neuralode-b32-withCLS-lr1e-4-20scheduler-nosoftplus'
+# exp_name: 'causalode-60-train-42-nuplan-neuralode-b32-noCLS-lr1e-4-20scheduler-hiddenMode16'
+# ckpt_path: 'causalode/6tiaqkjx/checkpoints/epoch=35-val/brier_fde=3.84.ckpt' #causalode (old)
+
+## Completed ckpts
+# ckpt_path: 'causalode/b2dpm5ze/checkpoints/epoch=91-val/brier_fde=2.54.ckpt' # causalodeV3
+# ckpt_path: 'causalode/lzgrao13/checkpoints/epoch=99-val/brier_fde=2.27.ckpt' # causalodeV1
+# ckpt_path: 'causalode/947ddfjg/checkpoints/epoch=128-val/brier_fde=1.64.ckpt' # wayformer-42
+# ckpt_path: 'causalode/w7eqs60s/checkpoints/epoch=74-val/brier_fde=1.82.ckpt' # G2LTraj-42
+# ckpt_path: 'causalode/4qjihsbe/checkpoints/epoch=29-val/brier_fde=1.61.ckpt' # MTR-42
+# ckpt_path: 'causalode/0ojwau76/checkpoints/epoch=91-val/brier_fde=1.79.ckpt' # autobot-42
+# ckpt_path: 'causalode/elndui7j/checkpoints/epoch=29-val/brier_fde=11.18.ckpt' # APE-42
+
+# ckpt_path: 'causalode/6eaahsje/checkpoints/epoch=86-val/brier_fde=1.81.ckpt' # ODEWayformer-42
+# ckpt_path: 'causalode/zoi7p199/checkpoints/epoch=7-val/brier_fde=5.68.ckpt'
+# ckpt_path: 'wayformer/zmxwxdnm/checkpoints/epoch=133-val/brier_fde=1.60.ckpt' # wayformer
+# ckpt_path: 'wayformer/60cgdjjj/checkpoints/epoch=80-val/brier_fde=1.96.ckpt' # causalode
+# ckpt_path: 'wayformer/l3s7anz7/checkpoints/epoch=112-val/brier_fde=1.65.ckpt' # odewayformer
+# ckpt_path: 'wayformer/66qw9rbu/checkpoints/epoch=97-val/brier_fde=1.94.ckpt' # causalode, no cls, no activation
+# ckpt_path: 'wayformer/17uzwnff/checkpoints/epoch=97-val/brier_fde=2.00.ckpt' # causalode, no cls, with activation
+
+## Waymo experiments
+# ckpt_path: 'Waymo/hjie6otp/checkpoints/epoch=78-val/brier_fde=2.57.ckpt' # wayformer
+# ckpt_path: 'Waymo/kzui0a6p/checkpoints/epoch=8-val/brier_fde=4.13.ckpt' # odewayformer
+
+## Nuplan experiments
+# ckpt_path: 'nuplan-pittsburgh/gsenxvew/checkpoints/epoch=24-val/brier_fde=2.67.ckpt'
+# ckpt_path: 'nuplan-pittsburgh/h0l62cj6/checkpoints/epoch=101-val/brier_fde=1.71.ckpt' # DODEFormer-k0.5
+# ckpt_path: 'nuplan-pittsburgh/vvzq81km/checkpoints/epoch=145-val/brier_fde=1.63.ckpt'  # wayformer-150-train-42-nuplan_pittsburgh-b32
+
+
+#### Completed experiments:
+## nuPlan => nuScenes
+# exp_name: 'DODEFormer-100-train-42-nuplan_pittsburgh-b32-k0.5'
+# ckpt_path: 'nuplan-pittsburgh/h0l62cj6/checkpoints/epoch=101-val/brier_fde=1.71.ckpt'
+# exp_name: 'DODEFormer-100-train-4200-nuplan_pittsburgh-b64-k0.5'
+# ckpt_path: 'nuplan-pittsburgh/9pzf004z/checkpoints/epoch=98-val/brier_fde=1.79.ckpt'
+# exp_name: 'wayformer-150-train-42-nuplan_pittsburgh-b32'
+# ckpt_path: 'nuplan-pittsburgh/vvzq81km/checkpoints/epoch=145-val/brier_fde=1.63.ckpt'
+# exp_name: 'autobot-100-train-42-nuplan_pittsburgh-b32'
+# ckpt_path: 'nuplan-pittsburgh/os2pjgj1/checkpoints/epoch=96-val/brier_fde=1.77.ckpt'
+# exp_name: 'G2LTraj-80-train-42-nuplan_pittsburgh-b32'
+# ckpt_path: 'nuplan-pittsburgh/ahyv3t5v/checkpoints/epoch=77-val/brier_fde=1.86.ckpt'
+# exp_name: 'MTR-40-train-42-nuplan_pittsburgh-b32'
+# ckpt_path: 'nuplan-pittsburgh/avtc8lg4/checkpoints/epoch=37-val/brier_fde=1.63.ckpt'
+# exp_name: 'APE-30-train-42' # old run
+# ckpt_path: 'causalode/elndui7j/checkpoints/epoch=29-val/brier_fde=11.18.ckpt'
+
+## WOMD => nuPlan
+# exp_name: 'DODEFormer-100-train-42-womd-b64-k0.5'
+# ckpt_path: 'womd/pwyqytu4/checkpoints/epoch=11-val/brier_fde=4.20.ckpt'
+# ckpt_path: 'womd/yrbzkf32/checkpoints/epoch=53-val/brier_fde=2.83.ckpt'
+# ckpt_path: 'womd/tic5cpk5/checkpoints/epoch=72-val/brier_fde=2.59.ckpt'
+# exp_name: 'DODEFormer-100-train-420-womd-b64-k0.5'
+# ckpt_path: 'womd/DODEFormer-420/epoch=75-val/epoch=75-val/brier_fde=2.57.ckpt'
+# exp_name: 'DODEFormer-100-train-4200-womd-b64-k0.5'
+# ckpt_path: 'womd/DODEFormer-4200/epoch=93-val/brier_fde=2.62.ckpt'
+# exp_name: 'wayformer-150-train-42-womd-b32'
+# ckpt_path: 'womd/lb22gb5p/checkpoints/epoch=118-val/brier_fde=2.49.ckpt'
+# exp_name: 'autobot-150-train-42-womd-b32'
+# ckpt_path: 'womd/hrjm11qg/checkpoints/epoch=92-val/brier_fde=2.68.ckpt'
+# exp_name: 'G2LTraj-80-train-42-womd-b32'
+# ckpt_path: 'womd/s4sua7si/checkpoints/epoch=70-val/brier_fde=2.85.ckpt'
+# exp_name: 'MTR-40-train-42-womd-b64'
+# ckpt_path: 'womd/br7yp7md/checkpoints/epoch=37-val/brier_fde=2.53.ckpt'
+# exp_name: 'APE-30-train-42-womd-b32'
+# ckpt_path: 'womd/95pu9ns6/checkpoints/epoch=26-val/brier_fde=18.19.ckpt'
+
+
+## Ablations
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-k0.2'
+# ckpt_path: 'nuplan-pittsburgh/ubufyqyp/checkpoints/epoch=97-val/brier_fde=1.94.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-k0.4'
+# ckpt_path: 'nuplan-pittsburgh/302v2lsw/checkpoints/epoch=96-val/brier_fde=1.84.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-k0.6'
+# ckpt_path: 'nuplan-pittsburgh/llc99tja/checkpoints/epoch=99-val/brier_fde=1.78.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-k0.8'
+# ckpt_path: 'nuplan-pittsburgh/fv0uyqql/checkpoints/epoch=93-val/brier_fde=1.83.ckpt'
+
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-k0.5-noODE'
+# ckpt_path: 'nuplan-pittsburgh/lhn5f4m6/checkpoints/epoch=97-val/brier_fde=1.93.ckpt' #?
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-noODE-noDisentanglement(GaussianMap)'
+# ckpt_path: 'nuplan-pittsburgh/y8qu44gq/checkpoints/epoch=97-val/brier_fde=1.74.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-noODE-noDisentanglement(originalMapping)'
+# ckpt_path: 'nuplan-pittsburgh/1tdduu0p/checkpoints/epoch=95-val/brier_fde=1.73.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-noDisentanglement'
+# ckpt_path: null # (old)
+
+
+## Rebuttal Experiments ##
+# exp_name: 'DODEFormer-100-train-42-nuplan-b128-removeRelevant-eval'
+# ckpt_path: 'rebuttal/lewgd3nr/checkpoints/epoch=97-val/brier_fde=1.83.ckpt'
+
+## Ablation - sensitivity
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-alpha10'
+# ckpt_path: 'sensitivity/to3p6ixh/checkpoints/epoch=96-val/brier_fde=1.90.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-alpha100'
+# ckpt_path: 'sensitivity/ma1q5wrq/checkpoints/epoch=98-val/brier_fde=2.08.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-alpha0.5'
+# ckpt_path: 'sensitivity/4aew5vbo/checkpoints/epoch=97-val/brier_fde=1.78.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-alpha0.75'
+# ckpt_path: 'sensitivity/bpuxjlzw/checkpoints/epoch=97-val/brier_fde=1.76.ckpt'
+# exp_name: 'DODEFormer-100-train-42-nuplan-b64-alpha0.25'
+# ckpt_path: 'sensitivity/ysvwifb0/checkpoints/epoch=95-val/brier_fde=1.75.ckpt'
+exp_name: 'DODEFormer-100-train-42-nuplan-b64-alpha0'
+ckpt_path: 'sensitivity/ip8lia5v/checkpoints/epoch=99-val/brier_fde=1.71.ckpt'
+
+
+
+seed: 42 # random seed 42, 420, 4200
+debug: False # debug mode, will use cpu only
+extrapolation: False # if true, 50/10 split to extrapolate the last 1s
+devices: [ 0, 1 ] # gpu ids
+project_name: 'sensitivity'
+# 'causalode', 'evaluations', 'fine-tuned', 'wayformer', 'nuplan-pittsburgh'
+# 'nuplan-test', 'nuscenes-test'
+vis: False
+
+# data related
+load_num_workers: 0 # number of workers for loading data
+# train_data_path: [ "data_samples/nuscenes" ] # list of paths to the training data
+train_data_path: [ "data_samples/nuplan-train_pittsburgh" ] # "data_samples/nuscenes", "data_samples/nuplan-train_pittsburgh", "data_samples/waymo-filtered"
+val_data_path: [ "data_samples/nuscenes-test" ] # "data_samples/nuscenes-test", "data_samples/nuplan-test", "data_samples/waymo_test"
+max_data_num: [ 1000000000000000 ] # maximum number of data for each training dataset
+past_len: 21 # history trajectory length, 2.1s/1.1s
+future_len: 60 # future trajectory length, 6s/8s
+object_type: [ 'VEHICLE' ] #, 'PEDESTRIAN', 'CYCLIST'] # object types included in the training set
+line_type: [ 'lane','stop_sign','road_edge','road_line','crosswalk','speed_bump' ] # line type to be considered in the input
+masked_attributes: [ 'z_axis', 'size' ] # attributes to be masked in the input, ['reward']
+trajectory_sample_interval: 1 # sample interval for the trajectory
+only_train_on_ego: False # only train on AV
+center_offset_of_map: [ 30.0, 0.0 ] # center offset of the map
+use_cache: False # use cache for data loading
+overwrite_cache: False # overwrite existing cache
+store_data_in_memory: False # store data in memory
+
+# missing data
+missing: False
+missing_prop: 0.50 # 0.05, 0.10, 0.15, 0.2
+
+# official evaluation
+nuscenes_dataroot: '/mnt/nas3_rcp_enac_u0900_vita_scratch/datasets/Prediction-Dataset/nuscenes/nuscenes_root'
+eval_nuscenes: False
+eval_waymo: False
+eval_nuplan: False
+
+defaults:
+# wayformer, autobot, MTR, APE, G2LTraj, DODEFormer
+  - method: DODEFormer
